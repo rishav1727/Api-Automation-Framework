@@ -35,8 +35,9 @@ jobs:
         
     - name: Run Pytest with Coverage
       env:
-        ENV: ${{ github.event.inputs.environment || 'qa' }}
+        ENV: ${{ github.event.inputs.environment }}
       run: |
+        if [ -z "$ENV" ]; then ENV="qa"; fi
         python -m pytest --env=$ENV --html=report.html --cov=src --cov-report=xml
         
     - name: Upload Test Report
