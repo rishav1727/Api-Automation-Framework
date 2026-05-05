@@ -37,7 +37,7 @@ jobs:
       env:
         ENV: ${{ github.event.inputs.environment || 'qa' }}
       run: |
-        pytest --env=$ENV --html=report.html --cov=src --cov-report=xml
+        python -m pytest --env=$ENV --html=report.html --cov=src --cov-report=xml
         
     - name: Upload Test Report
       uses: actions/upload-artifact@v3
