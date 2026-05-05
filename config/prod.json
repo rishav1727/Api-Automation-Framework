@@ -1,8 +1,8 @@
 {
-    "base_url": "https://reqres.in/api",
+    "base_url": "https://restful-booker.herokuapp.com",
     "timeout": 5,
     "credentials": {
-        "valid_user": "eve.holt@reqres.in",
-        "valid_pass": "cityslicka"
+        "valid_user": "admin",
+        "valid_pass": "password123"
     }
 }
