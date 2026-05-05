@@ -1,0 +1,8 @@
+{
+    "base_url": "https://reqres.in/api",
+    "timeout": 10,
+    "credentials": {
+        "valid_user": "eve.holt@reqres.in",
+        "valid_pass": "cityslicka"
+    }
+}
